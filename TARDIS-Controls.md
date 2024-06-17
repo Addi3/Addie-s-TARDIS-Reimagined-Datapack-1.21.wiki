@@ -2,7 +2,7 @@
 ![2024-06-17_09 32 03](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/d9bbe72a-c2b4-4fc9-9f24-d491b4f61a72)
 
 
-These buttons can swich the interior light colour (technically the glass colour but it's visible with shaders with coloured lighting).
+These buttons can swich the interior light colour (technically the glass colour but it's visible with shaders that allow coloured lighting).
 
 Recommended Shader - [Complementary Reimagined Euphoria Patches ](https://modrinth.com/mod/euphoria-patches)
 
