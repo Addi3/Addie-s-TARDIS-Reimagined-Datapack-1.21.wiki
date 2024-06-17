@@ -1,6 +1,7 @@
 ##  Welcome to **Addie's TARDIS Reimagined Datapack** Wiki!
 
-![2024-06-17_18 16 11](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/e670acca-9c12-4f52-a833-128446603638)
+![logo_alt](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/97288902-9c16-4477-8192-646956e91ade)
+
 
 
 
