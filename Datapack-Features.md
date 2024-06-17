@@ -5,6 +5,3 @@
 * The TARDIS
 * TARDIS Key
 * Rooms
-
-## Settings
-### non yet added
