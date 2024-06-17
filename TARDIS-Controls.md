@@ -9,28 +9,36 @@ Recommended Shader - [Complementary Reimagined Euphoria Patches ](https://modrin
 
 **Current Light Colours Supported:**
 * Red
-![2024-06-17_09 02 55](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/0beb0351-8d0a-4c14-aa5b-5108585e65c7)
+![2024-06-17_18 20 29](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/159b416e-48af-4f57-b4e9-4d8860512821)
+
 
 * Green
-![2024-06-17_09 03 45](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/79473bb8-c216-4260-a420-6b7fa08d47d7)
+![2024-06-17_18 21 00](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/142f2f33-b6d5-4f1a-97f9-0c6f66ea941f)
+
 
 * Blue
-![2024-06-17_09 03 21](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/8f8c9c9a-7095-4aa6-9371-51843bc9454b)
+![2024-06-17_18 20 24](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/474b0247-a08e-4409-8147-e484b07b88c6)
+
 
 * Cyan
-![2024-06-17_09 03 38](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/81b37528-e537-4444-9629-51a411a00c5f)
+![2024-06-17_18 20 40](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/3e502fdc-b86c-4656-b72e-e5283bd83dfa)
+
 
 * Black
-![2024-06-17_09 03 15](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/e9803e30-7c88-43d4-91cb-a57c9b59a1e3)
+![2024-06-17_18 20 20](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/30cdbe24-c93b-4864-bb6f-2f99954078f6)
+
 
 * Orange
-![2024-06-17_09 03 26](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/bf3768ea-5feb-4049-ae35-e4d6fb709a72)
+![2024-06-17_18 20 34](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/e31c4a22-943e-4cf5-96aa-1bd1eb51db45)
+
 
 * Purple 
-![2024-06-17_09 03 32](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/354edeb2-189c-4dde-b3ba-56c56a72a9c6)
+![2024-06-17_18 20 45](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/f409c121-29cd-4edd-9f82-f51e0db268e4)
+
 
 * White
-![2024-06-17_09 04 07](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/9a441b92-caa7-4d78-9f14-afca183ad47c)
+![2024-06-17_18 20 13](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/03813511-c1ed-4f9c-9da7-343812f56eca)
+
 -----------------------------------------------
 ## Power Lever
 ![2024-06-17_09 32 09](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/72e218c9-b956-4288-97ec-c07b6c3a82e8)
