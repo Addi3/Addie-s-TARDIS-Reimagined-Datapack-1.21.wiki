@@ -12,6 +12,7 @@ These buttons can swich the interior light colour (technically the glass colour 
 * Orange
 * Lime
 * Purple 
+* White
 
 ![TARDIS Lights](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/152225935/34198fa8-3402-48ec-91f9-922795dd7854)
 
