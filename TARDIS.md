@@ -1,6 +1,7 @@
 ## Creating the TARDIS
-no info
-## Repairing the TARDIS Interior
-![image](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/152225935/7705ef2c-2e05-44b6-84e8-9c7781cae53b)
+(put here how to get the tardis)
 
-no info
+## Repairing the TARDIS Interior
+![2024-06-17_09 20 05](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/f5394088-e01a-4f2a-96cb-d039ee0da590)
+
+(put here how to repair the tardis)
