@@ -1,7 +1,11 @@
-## Main Features - listed by version the were added
-### Version 0.1-1.21 [modrinth link here]
+# Main Features - listed by version the were added
+
+### Version 0.1-1.21 [attach modrinth link] > 40% done
 * Power Lever
-* Color Change 
+* Color Changeable Lights
 * The TARDIS
 * TARDIS Key
-* Rooms
+* Rooms; Control room, Kitchen, Dinning room, Steam room, Library
+* Corridors
+* Intro music (togglable in admin functions)
+* Emissive textures (ETF and EMF mods) 
