@@ -7,6 +7,8 @@
 ---------------------------
 # GLOWING TEXTURES
 - [Entity Texture Features](https://modrinth.com/mod/entitytexturefeatures)
+
+AND
 - [Entity Model Features](https://modrinth.com/mod/entity-model-features)
 
 **SHOWCASE**
