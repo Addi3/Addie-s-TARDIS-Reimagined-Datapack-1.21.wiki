@@ -1,9 +1,9 @@
-## Interior Colour Switching Buttons
+## Interior Colour Buttons
 ![2024-06-17_18 14 48](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/a02dd914-a6ab-4993-bc16-3df209273c71)
 
 
 
-These buttons can swich the interior light colour (technically the glass colour but it's visible with shaders that allow coloured lighting).
+These buttons can switch the interior light colour (technically the glass colour but it's visible with shaders that allow coloured lighting).
 
 Recommended Shader - [Complementary Reimagined Euphoria Patches ](https://modrinth.com/mod/euphoria-patches)
 
