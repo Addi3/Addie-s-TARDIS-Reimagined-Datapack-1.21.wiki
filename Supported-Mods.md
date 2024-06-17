@@ -6,8 +6,8 @@
 ![2024-06-17_18 27 50](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/aacb2719-297d-4378-aff7-02f059e5150f)
 ---------------------------
 # GLOWING TEXTURES
-- [Entity Texture Features](https://modrinth.com/mod/entity-model-features)
-- [Entity Model Features](https://modrinth.com/mod/entitytexturefeatures)
+- [Entity Texture Features](https://modrinth.com/mod/entity-texture-features)
+- [Entity Model Features](https://modrinth.com/mod/entity-model-features)
 
 **SHOWCASE**
 
