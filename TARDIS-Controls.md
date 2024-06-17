@@ -1,5 +1,6 @@
 ## Interior Colour Switching Buttons
-![2024-06-17_09 32 03](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/d9bbe72a-c2b4-4fc9-9f24-d491b4f61a72)
+![2024-06-17_18 14 48](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/a02dd914-a6ab-4993-bc16-3df209273c71)
+
 
 
 These buttons can swich the interior light colour (technically the glass colour but it's visible with shaders that allow coloured lighting).
