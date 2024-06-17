@@ -34,4 +34,4 @@ Recommended Shader - [Complementary Reimagined Euphoria Patches ](https://modrin
 ## Power Lever
 ![2024-06-17_09 32 09](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/72e218c9-b956-4288-97ec-c07b6c3a82e8)
 
-The power lever turns of the tardis, rendering it basically useless as nothing (except a few controls) won't work.
+The power lever turns off the tardis, rendering it basically useless as nothing will work (except a few controls).
