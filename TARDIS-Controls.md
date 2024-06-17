@@ -5,7 +5,7 @@
 
 These buttons can switch the interior light colour (technically the glass colour but it's visible with shaders that allow coloured lighting).
 
-Recommended Shader - [Complementary Reimagined Euphoria Patches ](https://modrinth.com/mod/euphoria-patches)
+(secret - the gallifryan on the each button says what color it is)  
 
 **Current Light Colours Supported:**
 * Red
