@@ -20,4 +20,4 @@
 
 
 ## Eye of Harmoney - Observe a dying star, the heart of the tardis, but dont stay in there for to long!
-(put image when room is done
+![2024-06-19_14 43 54](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/5225a842-72bd-4af1-85aa-fa047e8354d0)
