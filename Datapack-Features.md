@@ -5,7 +5,7 @@
 * Color Changeable Lights
 * The TARDIS
 * TARDIS Key
-* Rooms; Control room, Kitchen, Dinning room, Steam room, Library
+* Rooms; Control room, Kitchen, Dinning room, Steam room, Library, eye of harmony
 * Corridors
 * Intro music (togglable in admin functions)
 * Emissive textures (ETF and EMF mods) 
