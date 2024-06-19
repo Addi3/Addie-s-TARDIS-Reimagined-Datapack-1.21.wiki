@@ -1,7 +1,4 @@
 ## Bugs!
-* fix power lever not working
-* save tardis depth corridor
-* code so the other half of the EOH room spawns
 
 ## Console Features
 * add back everything the old tardis had  `Currently Working On`
