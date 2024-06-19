@@ -7,7 +7,7 @@
 * add disco light mode / other cool light modes `Currently Working On`
 * add upgrades; end upgrade, security upgrade, flight speed upgrade, show room names upgrade ..
 * add some galifryan to the console  `Currently Working On`
-* finish EOH room (need worldedit) `Currently Working On`
+* add air lock doors to EOH room
 
 ## Rooms
 * add rooms; time window room (will show area around the tardis), ARS tree room, eye of harmoney (journey to the centere of the tardis), old control rooms, Workshop `Currently Working On`
