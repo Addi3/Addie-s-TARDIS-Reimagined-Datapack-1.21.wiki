@@ -21,3 +21,4 @@
 * add quests > recived by phone calls on the door phone (NOT A PROMIS THAT IT CAN HAPPEN)
 * add advancements; when entering a tardis for the first time, when getting a key, when first taking off, when opening the EOH (NOT A PROMIS THAT IT CAN HAPPEN)
 * add icon to datapack!
+* make interior sfx play when exterior doors are open
