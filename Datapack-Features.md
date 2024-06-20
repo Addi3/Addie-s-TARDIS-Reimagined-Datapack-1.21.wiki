@@ -9,3 +9,5 @@
 * Corridors
 * Intro music (togglable in admin functions)
 * Emissive textures (ETF and EMF mods) 
+* noices when doors are open
+* datapack logo (pack.png)
