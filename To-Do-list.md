@@ -24,3 +24,4 @@
 * make interior sfx play when exterior doors are open
 * make a more tardis esq key
 * vortex sfx when in vortex flight
+* system control / artron mangagment - control where artron is needed 'say its needed to maintain shields you can put more into shields'
