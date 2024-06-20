@@ -4,14 +4,21 @@
 
 ***
 
-* add back everything the old tardis had  `Currently Working On`
+* add back everything the old tardis had  `Currently Working On` ↓
  - gear shift
  - fabricator
  - takeoff / land
  - gear shift (didnt finish)
- - handbrake`
+ - handbrake
  - fuel
- - monitor
+ - monitor ↓
+---------
+* shields
+* fuel
+* current coords / dimension
+* flight
+* exterior view
+-------------
  - coordinate / dimension travel < (gained with upgrade)
 ***
 * use worldboarder texture for shields
