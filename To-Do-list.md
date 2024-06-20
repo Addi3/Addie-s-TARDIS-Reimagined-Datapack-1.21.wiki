@@ -22,3 +22,5 @@
 * add advancements; when entering a tardis for the first time, when getting a key, when first taking off, when opening the EOH (NOT A PROMIS THAT IT CAN HAPPEN)
 * add icon to datapack!
 * make interior sfx play when exterior doors are open
+* make a more tardis esq key
+* vortex sfx when in vortex flight
