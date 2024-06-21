@@ -42,4 +42,5 @@
 * vortex sfx when in vortex flight
 * siphon fuel / artron mangagment - control where artron is needed 'say its needed to maintain shields you can put more into shields'
 * flight events
-* tardis possession - if its in the nether or end for a long ass time it will become possessed (can be disabled)
+* tardis possession - if its in the nether or end for a long ass time it will become possessed (can be disabled)#
+* if you hit the tardis with a mace it will speed up (risk of landing away from destination)
