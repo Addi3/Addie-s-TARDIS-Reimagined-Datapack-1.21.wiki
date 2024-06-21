@@ -11,7 +11,8 @@
  - gear shift (didnt finish)
  - handbrake
  - fuel
- - monitor ↓
+ - coordinate / dimension travel < (gained with upgrade)
+ - monitor ↓ `Currently Working On`
 ---------
 * shields
 * fuel
@@ -19,7 +20,6 @@
 * flight
 * exterior view
 -------------
- - coordinate / dimension travel < (gained with upgrade)
 ***
 * use worldboarder texture for shields
 * if you click the fabricator with a disc, it will play that disc (doesnt remove disc item)
