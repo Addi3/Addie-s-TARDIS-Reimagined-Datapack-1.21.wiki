@@ -23,7 +23,7 @@
 * make time vortex texture (animated)
 * make the tardis feel ALIVE!  `Currently Working On`
 * add disco light mode / other cool light modes `Currently Working On`
-* add upgrades; end upgrade, security upgrade, flight speed upgrade, show room names upgrade ..
+* add upgrades; end unlock upgrade, security upgrade, flight speed upgrade, shield size upgrade (max out size in blockbench)
 * add some galifryan to the console  `Currently Working On`
 -------------------------------------------
 ## Rooms
