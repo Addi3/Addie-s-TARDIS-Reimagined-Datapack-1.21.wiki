@@ -14,7 +14,7 @@
  - coordinate / dimension travel < (gained with upgrade)
  - monitor ↓ `Currently Working On`
 ---------
-* current coords / dimension
+* current coords / dimension (finish when adding de/remat) (show mod support and how to do it)
 * flight
 -------------
 ***
