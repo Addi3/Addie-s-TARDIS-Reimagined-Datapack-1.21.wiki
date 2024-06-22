@@ -41,3 +41,4 @@
 * flight events
 * tardis possession - if its in the nether or end for a long ass time it will become possessed (can be disabled)#
 * if you hit the tardis with a mace it will speed up (risk of landing away from destination)
+* custom planets / dimensions : space
