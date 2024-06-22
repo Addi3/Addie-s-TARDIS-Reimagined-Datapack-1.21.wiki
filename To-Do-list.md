@@ -14,11 +14,8 @@
  - coordinate / dimension travel < (gained with upgrade)
  - monitor ↓ `Currently Working On`
 ---------
-* shields
-* fuel
 * current coords / dimension
 * flight
-* exterior view
 -------------
 ***
 * use worldboarder texture for shields
