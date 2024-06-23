@@ -47,5 +47,18 @@ The power lever turns off the tardis, rendering it basically useless as nothing 
 
 -------------------------
 ## Monitor
+![2024-06-23_15 31 31](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/cf18cdc1-8fac-48de-b839-9bc2b0c3cc2a)
 
-(add photo and describe each function on the monitor)
+The monitor can be used to see the; fuel level, current tardis position, set / see current dimension, tardis Security - Exterior view, Shields (upgradable), HADS.
+
+------------------
+## Disk Drive
+![2024-06-23_15 31 43](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/fdee0fdf-87e7-4529-a76d-f4e957d6df78)
+
+The disk drive is used to insert upgrades into the Tardis's matrix to improve its performance.
+
+-------------
+## The Handbrake
+![2024-06-23_15 31 48](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/7c2fb55f-f6f0-425a-b040-b5e8e3341123)
+
+The handbrake is used to 'park' the tardis, meaning the throttle won't work and the tardis will refuse to take off.
