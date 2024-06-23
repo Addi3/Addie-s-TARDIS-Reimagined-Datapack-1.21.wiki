@@ -11,7 +11,7 @@
  - coordinate travel 
  - monitor ↓ `finish`
 ---------
-* current coords / dimension (finish when adding de/remat) (show mod support and how to do it)
+* current coords / dimension (`finish` when adding de/remat) (show mod support and how to do it)
 * flight
 * security (make it locked behind security upgrade) - HADS, `finish`
 -------------
