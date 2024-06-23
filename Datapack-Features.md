@@ -15,3 +15,4 @@
 * disk drive (put upgrades into it)
 * upgrades; `end upgrade` (unlocks the end dimension), `speed upgrade` (unlocks ability to do quick takeoff / land, `security upgrade` (unlocks security featrue on monitor (finish), `shield upgrade` (makes shields bigger)
 * handbrake - stops the throttle from working
+* coordinates pannel
