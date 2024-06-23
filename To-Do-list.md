@@ -13,7 +13,7 @@
 ---------
 * current coords / dimension (finish when adding de/remat) (show mod support and how to do it)
 * flight
-* security (make it locked behind security upgrade) `finish`
+* security (make it locked behind security upgrade) - HADS, `finish`
 -------------
 ***
 * if you click the disc drive with a disc, it will play that disc (doesnt remove disc item)
@@ -22,6 +22,7 @@
 * add disco light mode / other cool light modes `finish`
 * add upgrades; 
 * add some galifryan to the console
+* add a smaller (tokamak console monitor) monitor that will show the coords that are being typed.
 -------------------------------------------
 ## Rooms
 * add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop 
@@ -42,5 +43,3 @@
 * make recipes for the upgrades `finish`
 --------------------------
 ## WIKI
-- upgrades
-- monitor
