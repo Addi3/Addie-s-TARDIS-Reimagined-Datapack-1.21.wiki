@@ -1,7 +1,4 @@
 ## BUGS!
-- add 'say you are now a pilot' to pilot add function
-- add 'say you are no longer a pilot' to pilot remove function
-- quite new look sound
 ## Console Features
 
 ***
