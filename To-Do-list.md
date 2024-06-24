@@ -24,6 +24,7 @@
 * add disco light mode / other cool light modes `finish`
 * add upgrades; 
 * add some galifryan to the console
+* a way to save and load coordinates / position
 -------------------------------------------
 ## Rooms
 * add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop 
