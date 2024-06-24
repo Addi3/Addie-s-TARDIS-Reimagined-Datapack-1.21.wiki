@@ -1,21 +1,22 @@
-## Bugs!
-
+## BUGS!
+- add 'say you are now a pilot' to pilot add function
+- add 'say you are no longer a pilot' to pilot remove function
+- quite new look sound
 ## Console Features
 
 ***
 
 * add back everything the old tardis had ↓ `finish`
- - takeoff / land
+ - takeoff / land / coord travel
  - handbrake
  - fuel `finish`
- - coordinate travel 
  - monitor ↓ `finish`
 ---------
-* current coords / dimension (`finish` when adding de/remat) (show mod support and how to do it)
 * flight
 * security (make it locked behind security upgrade) - HADS, `finish`
 -------------
 ***
+* add pilot check to coord stuff `finish`
 * if you click the disc drive with a disc, it will play that disc (doesnt remove disc item)
 * make time vortex texture (animated, show through door windows when in 'vortex')
 * make the tardis feel ALIVE!  `finish`
