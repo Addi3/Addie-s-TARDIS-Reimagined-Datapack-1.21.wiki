@@ -5,7 +5,6 @@
  - takeoff / land / coord travel
  - fuel
  - make time vortex texture (animated, show through door windows when in 'vortex')
- - make recipes for the upgrades
  - vortex sfx at doors when in vortex flight
  - way to get tardis: tardis will spawn dead/abandoned (in a structure maybe?) (use overgrown interior) player will use item/s to reboot tardis 
  
@@ -19,6 +18,7 @@
 * security (make it locked behind security upgrade) - HADS, `finish`
 -------------
 ***
+* leave behind
 * randomizer
 * if you click the disc drive with a disc, it will play that disc (doesnt remove disc item)
 * make the tardis feel ALIVE!  `finish`
