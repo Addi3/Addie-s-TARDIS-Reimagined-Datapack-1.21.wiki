@@ -65,7 +65,7 @@ The handbrake is used to 'park' the tardis, meaning the throttle won't work and 
 
 -----------
 ## Coordinates
-![2024-06-23_21 47 10](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/41614e85-abe7-4f07-8934-081a96da302a)
+![2024-06-24_12 36 20](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/4d003142-9c10-403f-9e4f-7aa297c0ce3a)
 To change X, Y, and Z click the buttons on the left (they are color coded the same as the monitors coords), on the right side are the increase buttons which are (from top to bottom) 1, 10, 100, finally the green button confirms the coordinates (press when in vortex flight)
 
 (secret - the gallifryan on the each button says what it is does, say the one on the X button says 'X' in gallifryan)
