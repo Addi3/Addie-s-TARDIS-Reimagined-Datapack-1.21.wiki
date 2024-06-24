@@ -43,3 +43,4 @@
 * cool mod support stuff
 --------------------------
 ## WIKI
+recipes for upgrades
