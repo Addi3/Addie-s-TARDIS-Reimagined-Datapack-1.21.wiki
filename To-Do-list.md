@@ -19,6 +19,7 @@
 * security (make it locked behind security upgrade) - HADS, `finish`
 -------------
 ***
+* randomizer
 * if you click the disc drive with a disc, it will play that disc (doesnt remove disc item)
 * make the tardis feel ALIVE!  `finish`
 * add disco light mode / other cool light modes `finish`
