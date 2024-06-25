@@ -15,6 +15,7 @@ exterior view doesnt work (ask tendo)
 -------------
 ***
 * leave behind
+* when de/remating have a lightblock at the tardis and have it change levels
 * randomizer
 * if you click the disc drive with a disc, it will play that disc (doesnt remove disc item)
 * make the tardis feel ALIVE!  `finish`
