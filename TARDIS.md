@@ -1,12 +1,14 @@
-## Creating the TARDIS
-(put here how to get the tardis)
+## Getting the TARDIS
+![2024-06-25_23 56 05](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/a4c18a29-4ade-4f93-9dd6-70ed33f05497)
+when loaded into a world do `/function addie:ship_place` this will spawn a crashed ship underground near by. Once you've located the ship you will find a tardis inside the wreckage. (how ship is spawned will change!) Make sure to bring a nether star!
+
 ---------------------------------
 
 ## Repairing the TARDIS Interior
 ![2024-06-17_09 20 05](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/f5394088-e01a-4f2a-96cb-d039ee0da590)
+Firstly, craft a TARDIS Key and enter the tardis and head below the console. You will come across the lower console, chuck the nether star at the lower console. You will then receive instructions to leave the tardis, it wont repair until you have left!
 
-(put here how to repair the tardis)
-
+![2024-06-26_00 00 59](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/ca5a6968-bf0e-4d85-83bd-ddffc2bd8f6c)
 -----------------------------
 ## Upgrades
 
