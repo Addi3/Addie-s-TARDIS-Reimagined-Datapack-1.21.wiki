@@ -4,8 +4,7 @@
 ## Finish for update
  - disco lights
  - way to get tardis: tardis will spawn dead/abandoned (in a structure maybe?) (use overgrown interior) player will use item/s to reboot tardis 
- 
-
+ - make throttle lever model
 ## Console Features
 ***
 * add back everything the old tardis had ↓ `finish`
