@@ -1,6 +1,6 @@
 # Main Features - listed by version the were added
 
-### Version 0.1-1.21 [attach modrinth link] > 55% done
+### Version 0.1-1.21 [attach modrinth link] > 60% done
 * Power Lever
 * Color Changeable Lights
 * The TARDIS
