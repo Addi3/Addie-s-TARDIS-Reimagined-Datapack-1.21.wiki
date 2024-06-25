@@ -1,5 +1,5 @@
 ## BUGS!
-
+exterior view doesnt work (ask tendo)
 ------------
 ## Finish for update
  - disco lights
