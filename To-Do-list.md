@@ -1,5 +1,6 @@
 ## BUGS!
-exterior view doesnt work (ask tendo)
+tardis not spawning in the ship
+fix whole tardis repair / throwing nether star and leaving bit
 ------------
 ## Finish for update
  - disco lights
