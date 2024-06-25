@@ -2,10 +2,7 @@
 
 ------------
 ## Finish for update
- - takeoff / land / coord travel
- - fuel
- - make time vortex texture (animated, show through door windows when in 'vortex')
- - vortex sfx at doors when in vortex flight
+ - disco lights
  - way to get tardis: tardis will spawn dead/abandoned (in a structure maybe?) (use overgrown interior) player will use item/s to reboot tardis 
  
 
