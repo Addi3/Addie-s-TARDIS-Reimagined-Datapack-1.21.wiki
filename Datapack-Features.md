@@ -1,6 +1,6 @@
 # Main Features - listed by version the were added
 
-### Version 0.1-1.21 [attach modrinth link] > 90% done
+### Version 0.1-1.21 [attach modrinth link]
 * Power Lever
 * Color Changeable Lights
 * The TARDIS
@@ -13,7 +13,8 @@
 * Datapack logo (pack.png)
 * Monitor > `shows current coords / dimension` , `can select dimension` (mod support (not finished)), `security features` (shields, exterior view)
 * Disk drive (put upgrades into it)
-* Upgrades; `end upgrade` (unlocks the end dimension), `speed upgrade` (unlocks ability to do quick takeoff / land, `security upgrade` (unlocks security feature on monitor (finish), `shield upgrade` (makes shields bigger)
+* Upgrades; `end upgrade` (unlocks the end dimension), `speed upgrade` (does nothing yet), `security upgrade` (unlocks security feature on monitor), `shield upgrade` (makes shields bigger)
 * Handbrake - stops the throttle from working
 * Coordinates and dimensional travel
 * A way to get the tardis and repair it
+* throttle
