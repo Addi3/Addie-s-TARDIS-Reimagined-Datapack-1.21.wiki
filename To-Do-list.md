@@ -1,6 +1,8 @@
 ## BUGS!
 
  - fix whole tardis repair / throwing nether star and leaving bit
+ - save fixed interior with entites
+ - add it so non pilots cant use throttle
 ------------
 ## Finish for update
  - disco lights
