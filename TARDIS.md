@@ -21,5 +21,5 @@ Firstly, craft a TARDIS Key and enter the tardis and head below the console. You
 ### Shield upgrade - upgrades the size of the shields.
 ![upgrade_shield](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/35bb2311-6e64-4358-af37-294a96430bc7)
 
-### Speed upgrade - unlocks the ability to do a quick take off / land.
+### Speed upgrade - does nothing yet
 ![upgrade_speed](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/64dff4d2-49c9-4586-b29b-417b84f73eed)
