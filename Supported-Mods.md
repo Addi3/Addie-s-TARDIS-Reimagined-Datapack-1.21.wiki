@@ -17,6 +17,6 @@ AND
 
 ---------------------------
 # SPACCCCEEEE !
-- [Ad astra](https://modrinth.com/mod/ad-astra) 
+- Any 1.21 dimension mod
 
 **Needs finishing**
