@@ -1,7 +1,6 @@
 ## BUGS!
 ------------
 ## Finish for update
- - disco lights
  - make throttle lever model
 ## Console Features
 ***
@@ -12,6 +11,7 @@
 * security (make it locked behind security upgrade) - HADS, `finish`
 -------------
 ***
+* disco lights
 * leave behind
 * when de/remating have a lightblock at the tardis and have it change levels
 * randomizer
