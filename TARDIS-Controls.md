@@ -69,3 +69,8 @@ The handbrake is used to 'park' the tardis, meaning the throttle won't work and 
 To change X, Y, and Z click the buttons on the left (they are color coded the same as the monitors coords), on the right side are the increase buttons which are (from top to bottom) 1, 10, 100, finally the green button confirms the coordinates and the purple one confirms the set dimension (press when in this order: set dimension button the set coordinates button. if not pressed in this order you will end up at 0 200 0 in that dimension.)
 
 (secret - the gallifryan on the each button says what it is does, say the one on the X button says 'X' in gallifryan)
+
+-----------
+## Throttle
+![2024-06-27_00 22 20](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/28100ef9-478e-45ef-b2a4-263b6f3c44da)
+The throttle is used to take off and land the tardis.
