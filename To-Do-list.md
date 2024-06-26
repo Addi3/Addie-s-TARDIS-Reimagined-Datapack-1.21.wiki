@@ -1,6 +1,6 @@
 ## BUGS!
-tardis not spawning in the ship
-fix whole tardis repair / throwing nether star and leaving bit
+
+ - fix whole tardis repair / throwing nether star and leaving bit
 ------------
 ## Finish for update
  - disco lights
