@@ -1,13 +1,8 @@
 ## BUGS!
-
- - add it so non pilots cant use throttle
- - double takeoff/landing sounds playing
- - redstone time freezing
 ------------
 ## Finish for update
  - disco lights
  - make throttle lever model
- - add items to ship chest
 ## Console Features
 ***
 * add back everything the old tardis had ↓ `finish`
@@ -26,6 +21,9 @@
 * add upgrades; 
 * add some galifryan to the console
 * a way to save and load coordinates / position
+* direction change
+* time changer
+* weather changer
 -------------------------------------------
 ## Rooms
 * add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop 
