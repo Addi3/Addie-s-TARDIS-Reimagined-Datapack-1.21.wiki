@@ -17,6 +17,4 @@ AND
 
 ---------------------------
 # SPACCCCEEEE !
-- Any 1.21 dimension mod
-
-**Needs finishing**
+- Any 1.21 Dimension mod
