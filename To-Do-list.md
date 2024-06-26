@@ -1,7 +1,7 @@
 ## BUGS!
 ------------
 ## Finish for update
- - make throttle lever model
+
 ## Console Features
 ***
 * add back everything the old tardis had ↓ `finish`
