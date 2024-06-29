@@ -13,12 +13,13 @@
 ***
 * disco lights
 * leave behind
+* tooltips for controls
 * when de/remating have a lightblock at the tardis and have it change levels
 * randomizer
 * if you click the disc drive with a disc, it will play that disc (doesnt remove disc item)
 * make the tardis feel ALIVE!  `finish`
 * add disco light mode / other cool light modes `finish`
-* add upgrades; 
+* add upgrades; speed( if unlocked you can disable vortex flight and do a quick landing / takeoff)
 * add some galifryan to the console
 * a way to save and load coordinates / position
 * direction change
@@ -41,4 +42,3 @@
 * cool mod support stuff
 --------------------------
 ## WIKI
-recipes for upgrades
