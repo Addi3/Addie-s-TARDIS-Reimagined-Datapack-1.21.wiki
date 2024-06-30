@@ -73,4 +73,4 @@ To change X, Y, and Z click the buttons on the left (they are color coded the sa
 -----------
 ## Throttle
 ![2024-06-27_00 22 20](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/28100ef9-478e-45ef-b2a4-263b6f3c44da)
-The throttle is used to take off and land the tardis.
+The throttle is used to take off and land the tardis. (After taking off wait for the tardis to be in the vortex - indicated by the sfx - before landing).
