@@ -1,6 +1,6 @@
 ## Getting the TARDIS
 ![2024-06-25_23 56 05](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/a4c18a29-4ade-4f93-9dd6-70ed33f05497)
-when loaded into a world do `/function addie:ship_place` this will spawn a crashed ship underground near by at `y=17`. Once you've located the ship you will find a tardis inside the wreckage. (how ship is spawned will change!) Make sure to bring a nether star!
+when loaded into a world do `/function addie:ship_place` this will spawn a crashed ship underground near by at `y=17`. Once you've located the ship you will find a tardis inside the wreckage. (how ship is spawned will change!) Make sure to bring a nether star and a tardis key!. (to unlock the tardis `by default` right click the door)
 
 ---------------------------------
 
