@@ -2,6 +2,7 @@
 * when first moving location it moves you to 0 200 0
 * you can press both buttons in the air lock for the EOH
 * you can lock your self in and out of the EOH chamber - add buttons both side of each door
+* you can click the throttle when taking off / landing - disable it until in vortex flight
 ------------
 ## Finish for update 0.2
 * direction change
@@ -19,6 +20,7 @@
 * change hitbox entity from polar bear
 * when de/remating have a lightblock at the tardis and have it change levels
 * tardis will shake when in de/remating and in vortex flight
+* add vortex version of exterior view
 
 ## Console Features
 * disco lights
