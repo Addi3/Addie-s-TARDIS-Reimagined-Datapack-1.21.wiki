@@ -45,5 +45,6 @@
 * crash event (triggers: pulling handbrake in flight,)
 * move music entities to door armor stand 
 * better indication that u have; taken off, entered vortex flight, landed
+* book based manual
 --------------------------
 ## WIKI
