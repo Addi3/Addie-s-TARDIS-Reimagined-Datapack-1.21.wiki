@@ -1,4 +1,5 @@
 ## BUGS!
+when first moving location it moves you to 0 200 0
 ------------
 ## Finish for update
 
