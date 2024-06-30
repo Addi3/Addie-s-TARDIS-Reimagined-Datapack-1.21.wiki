@@ -1,5 +1,5 @@
 ## BUGS!
-when first moving location it moves you to 0 200 0
+* when first moving location it moves you to 0 200 0
 ------------
 ## Finish for update
 
@@ -43,5 +43,6 @@ when first moving location it moves you to 0 200 0
 * cool mod support stuff
 * change hitbox entity from polar bear
 * crash event (triggers: pulling handbrake in flight,)
+* move music entities to door armor stand 
 --------------------------
 ## WIKI
