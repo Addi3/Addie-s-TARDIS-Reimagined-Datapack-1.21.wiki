@@ -21,6 +21,7 @@
 * when de/remating have a lightblock at the tardis and have it change levels
 * tardis will shake when in de/remating and in vortex flight
 * add vortex version of exterior view
+* animated window texture when in vortex
 
 ## Console Features
 * disco lights
