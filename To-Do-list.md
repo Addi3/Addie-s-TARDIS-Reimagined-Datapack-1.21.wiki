@@ -1,6 +1,7 @@
 ## BUGS!
 * when first moving location it moves you to 0 200 0
 * you can press both buttons in the air lock for the EOH
+* you can lock your self in and out of the EOH chamber
 ------------
 ## Finish for update 0.2
 * direction change
