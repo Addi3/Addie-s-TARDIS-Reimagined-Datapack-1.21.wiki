@@ -41,5 +41,6 @@
 * if you hit the tardis with a mace it will speed up (risk of landing away from destination)
 * cool mod support stuff
 * change hitbox entity from polar bear
+* crash event (triggers: pulling handbrake in flight,)
 --------------------------
 ## WIKI
