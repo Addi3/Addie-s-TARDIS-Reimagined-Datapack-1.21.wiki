@@ -23,6 +23,7 @@
 * Made exterior hitbox smaller
 * Vortex view for monitor and vortex in the windows
 * Exterior light now flashes when de/remating (improve for relase)
+* Added tooltips
 
 ### Bugs Fixed
 * tardis saying power is off when landing.
