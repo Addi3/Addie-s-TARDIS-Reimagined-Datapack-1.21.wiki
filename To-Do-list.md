@@ -17,7 +17,6 @@
 * move music entities to door armor stand
 * better indication that u have; taken off, entered vortex flight, landed
 * book based manual (crafted by getting papers from the libary)
-* change hitbox entity from polar bear
 * when de/remating have a lightblock at the tardis and have it change levels
 * tardis will shake when in de/remating and in vortex flight
 * add vortex version of exterior view
