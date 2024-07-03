@@ -9,13 +9,11 @@
 * time changer
 * weather changer
 * speed upgrade (if unlocked you can disable vortex flight and do a quick landing / takeoff)
-* tooltips for controls
 * MONITOR 
    * HADS
    * flight
+   * tooltips for controls (also better indication that u have; taken off, entered vortex flight, landed)
 * eye of harmoney (use it for refuling  and repairing - when you first find the tardis it'll have sparks all around it, itll be completly unstable, once you turn it stable it'll repair the tardis)
-* move music entities to door armor stand
-* better indication that u have; taken off, entered vortex flight, landed
 * book based manual (crafted by getting papers from the libary)
 * tardis will shake when in de/remating and in vortex flight
 
