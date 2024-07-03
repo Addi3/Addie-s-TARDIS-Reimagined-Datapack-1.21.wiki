@@ -21,3 +21,4 @@
 ----------
 ### Version 0.2-1.21 [Download link here]
 * Made exterior hitbox smaller
+* vortex view for monitor
