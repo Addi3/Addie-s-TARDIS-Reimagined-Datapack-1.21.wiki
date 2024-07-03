@@ -22,3 +22,6 @@
 ### Version 0.2-1.21 [Download link here]
 * Made exterior hitbox smaller
 * vortex view for monitor and vortex in the windows
+
+### Bugs Fixed
+* tardis saying power is off when landing.
