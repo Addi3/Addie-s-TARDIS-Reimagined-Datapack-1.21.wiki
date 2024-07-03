@@ -18,3 +18,6 @@
 * Coordinates and dimensional travel
 * A way to get the tardis and repair it
 * throttle
+----------
+### Version 0.2-1.21 [Download link here]
+* Made exterior hitbox smaller
