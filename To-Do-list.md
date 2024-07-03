@@ -44,3 +44,4 @@
 * add ground search
 --------------------------
 ## WIKI
+* tool tips - say: show what each control is, also tells you when; taking off, in vortex, and landing
