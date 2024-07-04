@@ -4,6 +4,8 @@
 * you can lock your self in and out of the EOH chamber - add buttons both side of each door
 * you can click the throttle when taking off / landing - disable it until in vortex flight
 ------------
+# Tardis Manual- update when necessary
+----------
 ## Finish for update 0.2
 * direction change
 * time changer
