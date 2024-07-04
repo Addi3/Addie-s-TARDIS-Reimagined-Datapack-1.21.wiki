@@ -23,3 +23,7 @@ Firstly, craft a TARDIS Key and enter the tardis and head below the console. You
 
 ### Speed upgrade - does nothing yet
 ![upgrade_speed](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/64dff4d2-49c9-4586-b29b-417b84f73eed)
+
+### TARDIS Manual
+![manual](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/2053ebf7-d8f4-4f77-85ac-ebc94c45c1b6)
+This manual will teach you how to use the tardis and its features, like an in-game wiki.
