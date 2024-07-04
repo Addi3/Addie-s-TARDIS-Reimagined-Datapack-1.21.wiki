@@ -25,5 +25,5 @@ Firstly, craft a TARDIS Key and enter the tardis and head below the console. You
 ![upgrade_speed](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/64dff4d2-49c9-4586-b29b-417b84f73eed)
 
 ### TARDIS Manual
-![manual](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/2053ebf7-d8f4-4f77-85ac-ebc94c45c1b6)
+![manual](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/faff0078-aeaf-41f6-9a3d-2e0c7c8080fa
 This manual will teach you how to use the tardis and its features, like an in-game wiki.
