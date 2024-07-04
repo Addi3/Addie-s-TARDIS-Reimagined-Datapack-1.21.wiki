@@ -58,7 +58,7 @@ The monitor can be used to see the; fuel level, current tardis position (clickin
 The disk drive is used to insert upgrades into the Tardis's matrix to improve its performance.
 
 -------------
-## The Handbrake
+## Handbrake
 ![2024-06-23_15 31 48](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/7c2fb55f-f6f0-425a-b040-b5e8e3341123)
 
 The handbrake is used to 'park' the tardis, meaning the throttle won't work and the tardis will refuse to take off.
