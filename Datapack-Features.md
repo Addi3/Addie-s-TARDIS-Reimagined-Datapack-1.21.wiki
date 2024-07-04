@@ -24,6 +24,6 @@
 * Vortex view for monitor and vortex in the windows
 * Exterior light now flashes when de/remating (improve for relase)
 * Added tooltips
-
+* Added Tardis Manual
 ### Bugs Fixed
 * tardis saying power is off when landing.
