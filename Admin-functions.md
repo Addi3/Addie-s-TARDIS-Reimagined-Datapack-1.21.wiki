@@ -8,3 +8,4 @@
 * /function addie:admin/play_music_again will remove your pilot role
 * /function addie:admin/repair_tardis repairs the tardis
 * /function addie:admin/spawn_tardis spawns the tardis(dont use if you already own a tardis)
+* /function addie:admin/get_manual gives you the manual
