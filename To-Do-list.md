@@ -13,7 +13,6 @@
    * HADS
    * flight
 * eye of harmoney (use it for refuling  and repairing - when you first find the tardis it'll have sparks all around it, itll be completly unstable, once you turn it stable it'll repair the tardis)
-* book based manual (crafted by getting papers from the libary)
 * tardis will shake when in de/remating and in vortex flight
 
 ## Console Features
