@@ -20,4 +20,6 @@
 ![2024-06-24_18 14 14](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/32a3bd4e-7670-48ad-82f1-3149fb43361a)
 
 ### TARDIS Manual
-add recipe
+![2024-07-04_14 44 34](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/d359ea79-c948-45c5-b32f-76a47417a499)
+
+It will show a knowledge book but if you move the item to your inventory it will become the manual!
