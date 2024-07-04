@@ -18,3 +18,6 @@
 
 ### Speed Upgrade
 ![2024-06-24_18 14 14](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/32a3bd4e-7670-48ad-82f1-3149fb43361a)
+
+### TARDIS Manual
+add recipe
