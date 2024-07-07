@@ -16,6 +16,7 @@
    * flight
 * eye of harmoney (use it for refuling  and repairing - when you first find the tardis it'll have sparks all around it, itll be completly unstable, once you turn it stable it'll repair the tardis)
 * tardis will shake when in de/remating and in vortex flight
+* rename security to options
 
 ## Console Features
 * disco lights
@@ -42,6 +43,7 @@
 * cool mod support stuff
 * crash event - will temporarily disable the tardis from being accessed, will remove some trust, will land short distance from set coords(triggers: pulling handbrake in flight,)
 * add ground search
+* door auto close (enabled in options)
 --------------------------
 ## WIKI
 * tool tips - say: show what each control is, also tells you when; taking off, in vortex, and landing
