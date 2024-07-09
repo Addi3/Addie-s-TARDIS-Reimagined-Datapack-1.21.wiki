@@ -44,6 +44,7 @@
 * crash event - will temporarily disable the tardis from being accessed, will remove some trust, will land short distance from set coords(triggers: pulling handbrake in flight,)
 * add ground search
 * door auto close (enabled in options)
+* nether upgrade (unlock the nether)
 --------------------------
 ## WIKI
 * tool tips - say: show what each control is, also tells you when; taking off, in vortex, and landing
