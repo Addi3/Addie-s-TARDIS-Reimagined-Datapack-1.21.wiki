@@ -32,7 +32,7 @@
 * a way to save and load coordinates / position
 -------------------------------------------
 ## Rooms
-* add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop, classic console room (my first first ever data pack one 😄 )
+* add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop, classic console room (my first first ever data pack one)
 * make corridors
 ---------------------------------------------
 ## Other
@@ -49,5 +49,6 @@
 * door auto close (enabled in options)
 * nether upgrade (unlock the nether)
 * a way to find the tardis, if lost
+* change spinny light redstone to obeservers
 --------------------------
 ## WIKI
