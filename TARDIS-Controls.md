@@ -40,8 +40,8 @@ These buttons can switch the interior light colour (technically the glass colour
 ![2024-06-17_18 20 13](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/03813511-c1ed-4f9c-9da7-343812f56eca)
 
 -----------------------------------------------
-## Power Lever
-![2024-06-17_09 32 09](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/72e218c9-b956-4288-97ec-c07b6c3a82e8)
+## Power Switch
+![2024-07-11_15 33 42](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/80d4f8e2-4396-4aab-ba8b-0e4ac660d424)
 
 The power lever turns off the tardis, rendering it basically useless as nothing will work (except a few controls).
 
