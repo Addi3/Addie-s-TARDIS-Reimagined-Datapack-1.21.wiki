@@ -48,5 +48,6 @@
 * add ground search
 * door auto close (enabled in options)
 * nether upgrade (unlock the nether)
+* a way to find the tardis, if lost
 --------------------------
 ## WIKI
