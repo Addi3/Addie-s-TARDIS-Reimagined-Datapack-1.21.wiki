@@ -18,6 +18,7 @@
 * eye of harmoney (use it for refuling  and repairing - when you first find the tardis it'll have sparks all around it, itll be completly unstable, once you turn it stable it'll repair the tardis)
 * tardis will shake when in de/remating and in vortex flight
 * rename security to options
+* Improve exterior de/remat light flash
 
 ## Console Features
 * disco lights
