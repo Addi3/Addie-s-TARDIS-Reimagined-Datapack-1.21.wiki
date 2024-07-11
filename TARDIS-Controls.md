@@ -49,7 +49,7 @@ The power lever turns off the tardis, rendering it basically useless as nothing 
 ## Monitor
 ![2024-06-23_15 31 31](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/cf18cdc1-8fac-48de-b839-9bc2b0c3cc2a)
 
-The monitor can be used to see the; fuel level, current tardis position (clicking the part of the monitor where this is will change it to show the set coordinates), set / see current dimension, tardis Security - Exterior view, Shields (upgradable), HADS.
+The monitor can be used to see the; fuel level, current tardis position (clicking the part of the monitor where this is will change it to show the set coordinates), set / see current dimension, tardis Security - Exterior view, Shields (upgradable), HADS, Tool-Tips (can show what each control is, also tells you when; taking off, in vortex, and landing)
 
 ------------------
 ## Disk Drive
