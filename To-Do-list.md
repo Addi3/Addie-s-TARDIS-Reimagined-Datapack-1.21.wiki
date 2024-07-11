@@ -30,7 +30,7 @@
 * a way to save and load coordinates / position
 -------------------------------------------
 ## Rooms
-* add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop,
+* add rooms; time window room (will show area around the tardis), ARS tree room, old control rooms, Workshop, classic console room (my first first ever data pack one 😄 )
 * make corridors
 ---------------------------------------------
 ## Other
