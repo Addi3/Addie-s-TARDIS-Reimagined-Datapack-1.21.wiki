@@ -25,5 +25,7 @@
 * Exterior light now flashes when de/remating (improve for relase)
 * Added tooltips
 * Added Tardis Manual (will update when necessary)
+* Changed 'Power Lever' to a 'Power Switch'
+
 ### Bugs Fixed
 * tardis saying power is off when landing.
