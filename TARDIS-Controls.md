@@ -43,7 +43,7 @@ These buttons can switch the interior light colour (technically the glass colour
 ## Power Switch
 ![2024-07-11_15 33 42](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/80d4f8e2-4396-4aab-ba8b-0e4ac660d424)
 
-To activate the power, firstly open the cover by `right clicking` on it. Once it is open you then click on the red switch to turn on the power, you can then close the cover by `left clicking` on it. To turn off the power, `left click` the red switch The power lever turns off the tardis, rendering it basically useless as nothing will work (except a few controls).
+To activate the power, firstly open the cover by `right clicking` on it. Once it is open you then click on the red switch to turn on the power, you can then close the cover by `left clicking` on it. To turn off the power, `left click` the red switch. The power (when off) renders the tardis basically useless as nothing will work (except a few controls).
 
 -------------------------
 ## Monitor
