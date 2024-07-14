@@ -9,7 +9,7 @@
 ## Finish for update 0.2 (from top to bottom)
 * make it more complex to take off(in this order);handbrake, zig-zag plotter(model), helmic regulator(model), prime fuel(model), throttle.
 *re-model/texture throttle, handbrake
-* direction change
+* direction change (45 degrease)
 * time changer
 * weather changer
 * speed upgrade (if unlocked you can disable vortex flight and do a quick landing / takeoff)
