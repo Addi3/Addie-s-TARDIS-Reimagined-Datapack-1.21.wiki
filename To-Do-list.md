@@ -1,7 +1,5 @@
 ## BUGS!
 * when first moving location it moves you to 0 200 0
-* you can press both buttons in the air lock for the EOH
-* you can lock your self in and out of the EOH chamber - add buttons both side of each door
 * you can click the throttle when taking off / landing - disable it until in vortex flight
 ------------
 ### Tardis Manual- update when necessary
@@ -16,7 +14,7 @@
 * MONITOR 
    * HADS
    * flight
-* eye of harmoney (use it for refuling  and repairing - when you first find the tardis it'll have sparks all around it, itll be completly unstable, once you turn it stable it'll repair the tardis)
+* eye of harmoney (use it for refuling)
 * tardis will shake when in de/remating and in vortex flight
 * rename security to options
 * Improve exterior de/remat light flash
