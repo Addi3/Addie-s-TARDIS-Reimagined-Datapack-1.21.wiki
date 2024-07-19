@@ -29,4 +29,6 @@
 * Changed Tardis repair system (refer to wiki or in game manual)
 
 ### Bugs Fixed
-* tardis saying power is off when landing.
+* Tardis saying power is off when landing.
+* You can press both buttons in the air lock for the EOH
+* You can lock your self in and out of the EOH chamber - add buttons both side of each door
