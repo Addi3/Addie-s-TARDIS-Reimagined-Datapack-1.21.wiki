@@ -20,7 +20,7 @@ Firstly, craft a TARDIS Key and enter the Tardis, then head to the eye of harmon
 ### Monitor upgrade 
 ![upgrade_security](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/98ce4936-9a81-45f0-832f-27f5463ad8b6)
 
- Unlocks the options menu of the console.
+ Unlocks the options menu on the monitor.
 
 ### Shield upgrade
 ![upgrade_shield](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/35bb2311-6e64-4358-af37-294a96430bc7)
