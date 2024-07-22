@@ -23,3 +23,8 @@
 ![2024-07-04_14 44 34](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/d359ea79-c948-45c5-b32f-76a47417a499)
 
 It will show a knowledge book but if you move the item to your inventory it will become the manual!
+
+### Artron Bottle
+![artron_bottle](https://github.com/user-attachments/assets/1ef43fce-5512-4065-a9c2-05c89e8f629f)
+
+It will show a knowledge book but if you move the item to your inventory it will become the bottle!
