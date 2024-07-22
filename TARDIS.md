@@ -12,17 +12,25 @@ Firstly, craft a TARDIS Key and enter the Tardis, then head to the eye of harmon
 -----------------------------
 ## Upgrades
 
-### End upgrade - unlocks the end dimension.
+### End upgrade
 ![upgrade_end](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/c9a6117d-cf77-405e-84c6-713fe5552871)
 
-### Security upgrade - unlocks the security feature of the console.
+ Unlocks the ability for the tardis to travel to the end dimension.
+
+### Monitor upgrade 
 ![upgrade_security](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/98ce4936-9a81-45f0-832f-27f5463ad8b6)
 
-### Shield upgrade - upgrades the size of the shields.
+ Unlocks the options menu of the console.
+
+### Shield upgrade
 ![upgrade_shield](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/35bb2311-6e64-4358-af37-294a96430bc7)
 
-### Speed upgrade - does nothing yet
+ Upgrades the size of the shields.
+
+### Speed upgrade
 ![upgrade_speed](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/64dff4d2-49c9-4586-b29b-417b84f73eed)
+
+ Does nothing yet.
 
 ### TARDIS Manual
 ![manual](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/e5ccf3b4-583c-4b60-bf28-c164a7159cb1)
