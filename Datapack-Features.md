@@ -28,7 +28,7 @@
 * Changed 'Power Lever' to a 'Power Switch'
 * Changed Tardis repair system (refer to wiki or in game manual)
 
-- Bugs Fixed
+-Bugs Fixed
 * Tardis saying power is off when landing.
 * You can press both buttons in the air lock for the EOH
 * You can lock your self in and out of the EOH chamber
