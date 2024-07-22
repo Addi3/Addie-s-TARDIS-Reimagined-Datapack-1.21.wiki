@@ -27,6 +27,7 @@
 * Added Tardis Manual (will update when necessary)
 * Changed 'Power Lever' to a 'Power Switch'
 * Changed Tardis repair system (refer to wiki or in game manual)
+* Added refuelling (refer to wiki or in game manual)
 
 -Bugs Fixed
 * Tardis saying power is off when landing.
