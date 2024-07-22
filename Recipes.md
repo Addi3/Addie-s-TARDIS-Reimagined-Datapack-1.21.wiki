@@ -10,7 +10,7 @@
 ### End Upgrade
 ![2024-06-24_18 14 18](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/d5d20453-ff9a-478e-be21-702909ad6574)
 
-### Security Upgrade
+### Monitor Upgrade
 ![2024-06-24_18 14 08](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/4cba979b-ba81-43cd-8466-1f4f5bf12683)
 
 ### Shield Upgrade
