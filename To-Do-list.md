@@ -13,7 +13,6 @@
 * MONITOR 
    * HADS
    * flight
-* eye of harmoney (use it for refuling)
 * tardis will shake when in de/remating and in vortex flight
 * rename security to options
 * Improve exterior de/remat light flash
