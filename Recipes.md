@@ -11,7 +11,7 @@
 ![2024-06-24_18 14 18](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/d5d20453-ff9a-478e-be21-702909ad6574)
 
 ### Monitor Upgrade
-![2024-06-24_18 14 08](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/4cba979b-ba81-43cd-8466-1f4f5bf12683)
+![2024-06-24_18 14 08](https://github.com/user-attachments/assets/93448fc2-72a5-452d-857d-e4eab18ce49c)
 
 ### Shield Upgrade
 ![2024-06-24_18 14 03](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/93a5b00e-8b12-4c70-8f87-8ab4c2360792)
