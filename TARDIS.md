@@ -28,3 +28,9 @@ Firstly, craft a TARDIS Key and enter the Tardis, then head to the eye of harmon
 ![manual](https://github.com/Addi3/Addie-s-TARDIS-Reimagined-Datapack-1.21/assets/122154427/e5ccf3b4-583c-4b60-bf28-c164a7159cb1)
 
 This manual will teach you how to use the tardis and its features, like an in-game wiki.
+
+### Refueling
+![bottle](https://github.com/user-attachments/assets/158e3d58-e0ce-4293-ab7e-25576f7936b9)
+
+If you drop a bottle of artron (on the same spot you put the nether star) it will add 50 fuel to the TARDIS.
+
