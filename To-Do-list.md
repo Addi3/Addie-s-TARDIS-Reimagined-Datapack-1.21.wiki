@@ -1,6 +1,5 @@
 ## BUGS!
 * when first moving location it moves you to 0 200 0
-* you can click the throttle when taking off / landing - disable it until in vortex flight
 ------------
 ### Tardis Manual- update when necessary
 ----------
