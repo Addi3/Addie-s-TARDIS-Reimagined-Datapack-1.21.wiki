@@ -19,7 +19,7 @@
 * A way to get the tardis and repair it
 * throttle
 ----------
-### Version 0.2-1.21 [Download link here]
+### Version 0.2-1.21 [Download Here](https://modrinth.com/datapack/cosmic-odyssey/version/BL2V4kdm)
 * Made exterior hitbox smaller
 * Vortex view for monitor and vortex in the windows
 * Exterior light now flashes when de/remating (improve for relase)
